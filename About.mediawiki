@@ -13,7 +13,7 @@ The meta will begin by navigating to the Ursuins area. You do not need to alread
 If your character knows the Rossu Morta Chapterhouse recall spell, it will use that spell to get to the chapterhouse. Otherwise, it will  use /haven and use the statue to teleport. 
 
 == Flagging ==
-The meta will start by talking to Gribble to flag. If your timer is not yet up to flag, you can still run the meta, and it will periodically check if your timer is up. When the timer is up, it will navigate to Gribble to flag, and resume hunting. 
+The meta will start by talking to Gribble to flag. If your timer is not yet up to flag, you can still run the meta, and it will periodically check if your timer is up. When the timer is up, it will navigate to Gribble to flag, and resume hunting. This means that you could start the meta with 2 hours left before you can flag, leave for several hours, and come back with the kill task complete. 
 
 == Hunting ==
 After flagging, your character will navigate to the hunting area and being killing Ursuins. Your character will hunt along whatever navigation route is defined in the UrsuinsHunting.nav file. You can modify the included UrsuinsHunting.nav file to suit your own desired hunting route, but the hunting route should not start too close to the house as to avoid getting monsters stuck inside, or potentially attacking players that aren't buffed yet.
